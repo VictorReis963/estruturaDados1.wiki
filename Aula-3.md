@@ -1,14 +1,14 @@
 
 # Estruturas de Dados I
 
-##Java e Orientação a Objetos
+## Java e Orientação a Objetos
 
-###Conteúdo
+### Conteúdo
 O relatório abaixo deve conter o código fonte de cada um dos exercícios relacionados a Java e
 Orientação a Objetos, incluindo um teste de cada um deles (Printscreen).
 Ao enviar pelo Moodle, não se esquecer de incluir o relatório e os códigos fontes (.Java) criados
 compactados.
-###Exercícios
+### Exercícios
 1. Crie uma classe Retângulo com atributos comprimento e largura, cada um com padrão 1. A classe
 deve incluir os métodos get e set para ambos os atributos e um método para calcular a área do
 retângulo. Crie uma classe TestRetangulo para testar o seu funcionamento. Antes de começar a
@@ -46,4 +46,4 @@ classe para testar o seu funcionamento. Questões para refletir:
 • Como adicionar um contato na agenda?
 • Como armazenar o contato na agenda?
 Faça o diagrama de classes UML antes de começar a programar.
-Relatório
+### Relatório
