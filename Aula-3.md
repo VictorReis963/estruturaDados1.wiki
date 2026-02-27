@@ -46,4 +46,11 @@ classe para testar o seu funcionamento. Questões para refletir:
 • Como adicionar um contato na agenda?
 • Como armazenar o contato na agenda?
 Faça o diagrama de classes UML antes de começar a programar.
-### Relatório
+## Relatório UMl's
+
+### Ex1
+
+<img width="977" height="372" alt="image" src="https://github.com/user-attachments/assets/d2a2b105-2fd0-45a9-ac11-db8c401775a1" />
+
+
+
